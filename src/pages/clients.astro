@@ -54,6 +54,23 @@ import Base from '../layouts/Base.astro';
         "name": "Adam Barnes"
       },
       "author": {
+        "@type": "Person",
+        "name": "Julian Forbes",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Arcangelo"
+        }
+      },
+      "reviewBody": "I came to Adam with a brief to create an online companion to a print book and concert series at a point when book and concerts were still very much in development. Despite the looseness of the initial parameters, he instantly understood the overall idea and how the online companion could work and what it could do. What really delighted me as we proceeded was his consistent respect for the wider project, and his constant attention to ensuring that his work was not just individually lively and creative but also integrally supportive of everyone else’s endeavours. The finished site is absolutely brilliant. When I showed it to the team there was general amazement, including an outright delighted “who made this?”. He checked the fine detail as he went, which on a project full of historical grey areas made him more indispensable than he may have cared to be. We now run the site ourselves and Sanity is a doddle. Where has it been all my life?"
+    },
+    {
+      "@type": "Review",
+      "itemReviewed": {
+        "@type": "ProfessionalService",
+        "@id": "https://www.adambarnes.biz/#business",
+        "name": "Adam Barnes"
+      },
+      "author": {
         "@type": "Organization",
         "name": "First Light Festival"
       },
@@ -169,6 +186,20 @@ import Base from '../layouts/Base.astro';
           <li>Photography</li>
           <li>Branding</li>
         </ul>
+      </article>
+
+      <!-- Julian Forbes, Arcangelo -->
+      <article class="client-card reveal">
+        <div class="client-avatar" aria-hidden="true">JF</div>
+        <h3 class="client-name">Julian Forbes</h3>
+        <p class="client-company">Arcangelo</p>
+        <p class="client-desc">I came to Adam with a brief to create an online companion to a print book and concert series at a point when book and concerts were still very much in development. Despite the looseness of the initial parameters, he instantly understood the overall idea and how the online companion could work and what it could do. What really delighted me as we proceeded was his consistent respect for the wider project, and his constant attention to ensuring that his work was not just individually lively and creative but also integrally supportive of everyone else’s endeavours. The finished site is absolutely brilliant. When I showed it to the team there was general amazement, including an outright delighted “who made this?”. He checked the fine detail as he went, which on a project full of historical grey areas made him more indispensable than he may have cared to be. We now run the site ourselves and Sanity is a doddle. Where has it been all my life?</p>
+        <p class="client-desc"><em>He wasn’t the only one. A Handel scholar who saw the site before launch wrote: “It really is a book! And the website layouts are splendidly elegant and intelligible.” One of the book’s authors called the composer lifelines “a fun resource that I think will play well with your audiences”.</em></p>
+        <ul class="client-tags" aria-label="Services provided">
+          <li>Web Design</li>
+          <li>Coding</li>
+        </ul>
+        <a href="case-study-arcangelo.html" class="cs-card-link">View case study →</a>
       </article>
 
       <!-- First Light Festival -->
