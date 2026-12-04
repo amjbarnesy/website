@@ -47,7 +47,7 @@ const breadcrumbTrail =
 const navLinks = [
   { href: '/web-design.html', label: 'Web Design', key: 'web-design' },
   { href: '/seo-geo.html', label: 'SEO & GEO', key: 'seo-geo' },
-  { href: '/photography.html', label: 'Photography', key: 'photography' },
+  { href: 'https://www.adambarnesphotos.co.uk/hire', label: 'Photography', key: 'photography', external: true },
   { href: '/clients.html', label: 'Clients', key: 'clients' },
   { href: '/about.html', label: 'About', key: 'about' },
   { href: '/faq.html', label: 'FAQ', key: 'faq' },
@@ -59,7 +59,7 @@ const menuLinks = [
   { href: '/', label: 'Home', page: 'home' },
   { href: '/web-design.html', label: 'Web Design', page: 'web-design' },
   { href: '/seo-geo.html', label: 'SEO & GEO', page: 'seo-geo' },
-  { href: '/photography.html', label: 'Photography', page: 'photography' },
+  { href: 'https://www.adambarnesphotos.co.uk/hire', label: 'Photography', page: 'photography', external: true },
   { href: '/clients.html', label: 'Clients', page: 'clients' },
   { href: '/about.html', label: 'About', page: 'about' },
   { href: '/faq.html', label: 'FAQ', page: 'faq' },
@@ -117,7 +117,7 @@ const menuLinks = [
     <a href="/" class="nav-logo" aria-label="Adam Barnes"><img src="/assets/logo.svg" alt="Adam Barnes" class="nav-logo-img" /></a>
     <div class="nav-links">
       {navLinks.map((l) => (
-        <a href={l.href} class={active === l.key ? 'active' : undefined}>{l.label}</a>
+        <a href={l.href} class={active === l.key ? 'active' : undefined}>{l.label}{l.external && <span aria-hidden="true"> ↗</span>}</a>
       ))}
     </div>
     <button class="nav-theme-btn" id="nav-theme-btn" title="Switch to dark mode" aria-label="Switch to dark mode">
@@ -133,7 +133,7 @@ const menuLinks = [
   <div class="menu-overlay" id="menu-overlay" role="dialog" aria-modal="true" aria-label="Navigation">
     <nav class="menu-nav">
       {menuLinks.map((l) => (
-        <a href={l.href} data-page={l.page}><span>{l.label}</span></a>
+        <a href={l.href} data-page={l.page}><span>{l.label}{l.external && <span aria-hidden="true"> ↗</span>}</span></a>
       ))}
       <label class="theme-switch" for="theme-toggle" title="Toggle dark / light mode">
         <input type="checkbox" id="theme-toggle" class="theme-switch__input" aria-label="Toggle dark mode" />
