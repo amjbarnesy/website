@@ -50,7 +50,9 @@ const signoff = ctaSignoff?.trim() || cta.signoff;
 ---
 <footer class="post-footer">
   <p class="post-signoff">{signoff}</p>
-  <a href={cta.href} class="btn-cta">{cta.label}</a>
+  {cta.href.startsWith('http')
+    ? <a href={cta.href} class="btn-cta" target="_blank" rel="noopener">{cta.label}<span aria-hidden="true"> ↗</span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"> (opens in a new tab)</span></a>
+    : <a href={cta.href} class="btn-cta">{cta.label}</a>}
 
   {related.length > 0 && (
     <section class="post-more" aria-label="More posts">
